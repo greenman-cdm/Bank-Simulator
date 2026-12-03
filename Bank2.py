@@ -16,10 +16,9 @@ last_deposit_date = "0"
 
 DAILY_DEPOSIT_LIMIT = 100
 SAVE_FILE = os.path.join(os.path.dirname(__file__), "BankVault2.json")
-ABOUT_FILE = os.path.join(os.path.dirname(__file__), "About.md")
 
 
-# Password functions
+# Password functions 
 
 def hash_password(plain_password):
     salt = os.urandom(16)
@@ -113,8 +112,7 @@ def settings_menu():
     print()
 
 
-# Saving and loading 
-
+# Saving and loading
 def file_read():
     global password, balance, amount_deposited_today, last_deposit_date
 
@@ -148,7 +146,7 @@ def file_write():
         json.dump(data, f, indent=2)
 
 
-# ---------- account functions ----------
+# Account functions
 
 def new_account():
     global password, balance, amount_deposited_today, last_deposit_date
@@ -205,7 +203,7 @@ def reset_daily_deposit():
         last_deposit_date = today
 
 
-# ---------- bank functions ----------
+# Bank functions
 
 def deposit():
     global balance, amount_deposited_today
@@ -256,7 +254,7 @@ def casino_switch():
     file_write()
 
 
-# ---------- settings functions ----------
+# Settings functions
 
 def change_password():
     global password
@@ -326,10 +324,8 @@ def delete_account():
 
 
 def about():
-    if os.path.exists(ABOUT_FILE):
-        webbrowser.open(ABOUT_FILE)
-    else:
-        print("About.md could not be found.")
+    print("Opening the project page on GitHub...")
+    webbrowser.open("https://github.com/greenman-cdm/Bank-Simulator")
 
 
 def settings():
@@ -356,7 +352,7 @@ def settings():
             print("Invalid option. Please choose 1, 2, 3, 4 or 5.")
 
 
-# ---------- main code ----------
+# Main code
 
 welcome_bank()
 try:
@@ -389,10 +385,6 @@ while True:
         break
     else:
         print("Invalid option. Please select 1, 2, 3, 4, 5 or 6.")
-
-
-
-
 
 
 
