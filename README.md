@@ -14,7 +14,7 @@ This project was created to improve my Python programming skills by building a r
 - 🏦 View account balance
 - 🎰 Built-in casino
 - 📊 Casino statistics
-- ⚙️ Customisable settings
+- ⚙️ Customizable settings
 - 🗑️ Delete account
 - ✅ Input validation and error handling
 
@@ -38,7 +38,7 @@ This project was created to improve my Python programming skills by building a r
 ### Option 2 (Git)
 
 ```bash
-git clone https://github.com/greenman.cdm/Bank-Simulator.git
+git clone https://github.com/greenman-cdm/Bank-Simulator.git
 ```
 
 Then open the project folder and run:
